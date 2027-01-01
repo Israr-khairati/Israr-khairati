@@ -82,6 +82,6 @@ I'm Israr, a Technology Associate at **IBT Innovations LLP** and AI Specialist a
 ## Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/israr-khairati/) &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://israr-khairati.vercel.app) &nbsp;
-[![Livefolio](https://img.shields.io/badge/Livefolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://livefolio-portfolio.vercel.app/p/israr-mohammed-a-khairati) &nbsp;
+[![Livefolio](https://img.shields.io/badge/Livefolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://livefolio-portfolio.vercel.app/) &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Israr-khairati) &nbsp;
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:israrkhairati1@gmail.com) &nbsp;
