@@ -14,11 +14,9 @@ I'm Israr, a Technology Associate at **IBT Innovations LLP** and AI Specialist a
 | [Daylight](https://github.com/Israr-khairati/daylight) | [GitHub](https://github.com/Israr-khairati/daylight) | Offline-first Android sleep, nap & screen-time tracker with no internet permission | Kotlin, Jetpack Compose, Room, 63 tests |
 | [QuoteCam](https://qoute-cam.vercel.app/) | [Website](https://qoute-cam.vercel.app/) | Offline-first quoting & GST invoicing for field teams; Kotlin rewrite cut APK from ~72 MB to ~1.8 MB | Kotlin, Compose, Next.js, PostgreSQL |
 | [CiviSmart](https://github.com/Israr-khairati/CiviSmart) | [GitHub](https://github.com/Israr-khairati/CiviSmart) | Multilingual (EN/HI/KN) AI-verified civic issue reporting with Gemini Vision, CLIP & 50 m dedup | React, Node.js, MongoDB, Docker, 26 tests |
-| [KrushiSeva](https://github.com/Israr-khairati/KrushiSeva) | [GitHub](https://github.com/Israr-khairati/KrushiSeva) | Crop disease detection for sugarcane, maize & tomato with treatment guidance & catalog | Python, Django, TensorFlow, Keras |
 | [Anveshana](https://github.com/Israr-khairati/Anveshana) | [GitHub](https://github.com/Israr-khairati/Anveshana) | Travel discovery & booking platform with Google OAuth, OTP reset, reels & itinerary generator | PHP, MySQL, JavaScript, OAuth |
+| [KrushiSeva](https://github.com/Israr-khairati/KrushiSeva) | [GitHub](https://github.com/Israr-khairati/KrushiSeva) | Crop disease detection for sugarcane, maize & tomato with treatment guidance & catalog | Python, Django, TensorFlow, Keras |
 | [StudyBot](https://github.com/Israr-khairati/StudyBot) | [Website](https://studybot-pi.vercel.app) | AI-powered student assistant built with the T3 Stack | T3 Stack |
-| [Mr Lube Expert](https://github.com/Israr-khairati/Mr-Lube-Expert) | [Website](https://mr-lube-expert.vercel.app) | Web application for automotive service management | TypeScript |
-| [JobTrack](https://github.com/Israr-khairati/JobTrack) | [GitHub](https://github.com/Israr-khairati/JobTrack) | Job application tracking tool | Python |
 
 ## 👔 Experience
 | Position | Company | Field | Work Period |
