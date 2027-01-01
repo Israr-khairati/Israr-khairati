@@ -4,7 +4,7 @@
 ## Hi There! 👨‍💻
 I'm Israr, a Technology Associate at **IBT Innovations LLP** and AI Specialist at **Deylo Tech**, based in Hubballi, Karnataka, India.
 - Most of my work is building software and working with data for AI — collection, annotation, QC, model evaluation, and the apps around them
-- Outside work, I ship end-to-end products like [Livefolio](https://livefolio-portfolio.vercel.app), [Daylight](https://github.com/Israr-khairati/daylight), [QuoteCam](https://www.linkedin.com/posts/israr-khairati_quotecam-cctv-cctvtechnician-ugcPost-7500266868646027265-BV3A/), and [CiviSmart](https://github.com/Israr-khairati/CiviSmart)
+- Outside work, I ship end-to-end products like [Livefolio](https://livefolio-portfolio.vercel.app), [Daylight](https://github.com/Israr-khairati/daylight), [QuoteCam](https://qoute-cam.vercel.app/), and [CiviSmart](https://github.com/Israr-khairati/CiviSmart)
 - Open to full-time, part-time, and freelance work in Software Development & Applied AI
 
 ## 📚 Projects
@@ -12,7 +12,7 @@ I'm Israr, a Technology Associate at **IBT Innovations LLP** and AI Specialist a
 | --- | --- | --- | --- |
 | [Livefolio](https://livefolio-portfolio.vercel.app) | [Website](https://livefolio-portfolio.vercel.app) | AI CV-to-portfolio builder with Groq LLMs, 34 templates, split-pane editor & human-review gate | Next.js, TypeScript, Supabase, 226 tests |
 | [Daylight](https://github.com/Israr-khairati/daylight) | [GitHub](https://github.com/Israr-khairati/daylight) | Offline-first Android sleep, nap & screen-time tracker with no internet permission | Kotlin, Jetpack Compose, Room, 63 tests |
-| QuoteCam | [Launch Post](https://www.linkedin.com/posts/israr-khairati_quotecam-cctv-cctvtechnician-ugcPost-7500266868646027265-BV3A/) | Offline-first quoting & GST invoicing for field teams; Kotlin rewrite cut APK from ~72 MB to ~1.8 MB | Kotlin, Compose, Next.js, PostgreSQL |
+| [QuoteCam](https://qoute-cam.vercel.app/) | [Website](https://qoute-cam.vercel.app/) | Offline-first quoting & GST invoicing for field teams; Kotlin rewrite cut APK from ~72 MB to ~1.8 MB | Kotlin, Compose, Next.js, PostgreSQL |
 | [CiviSmart](https://github.com/Israr-khairati/CiviSmart) | [GitHub](https://github.com/Israr-khairati/CiviSmart) | Multilingual (EN/HI/KN) AI-verified civic issue reporting with Gemini Vision, CLIP & 50 m dedup | React, Node.js, MongoDB, Docker, 26 tests |
 | [KrushiSeva](https://github.com/Israr-khairati/KrushiSeva) | [GitHub](https://github.com/Israr-khairati/KrushiSeva) | Crop disease detection for sugarcane, maize & tomato with treatment guidance & catalog | Python, Django, TensorFlow, Keras |
 | [Anveshana](https://github.com/Israr-khairati/Anveshana) | [GitHub](https://github.com/Israr-khairati/Anveshana) | Travel discovery & booking platform with Google OAuth, OTP reset, reels & itinerary generator | PHP, MySQL, JavaScript, OAuth |
